@@ -1,4 +1,4 @@
-# 跨集群数据迁移（Cross-cluster data migration）
+# 跨集群数据迁移
 
 跨集群数据迁移用于将 NebulaGraph 集群从一套物理机、虚拟机或容器环境迁移到另一套环境。迁移过程中，Meta 服务中记录的分片（partition）副本所在的 Storage 主机地址需要从旧集群主机替换为新集群主机。
 
